@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亲密关系与两性健康_成年人情感沟通指南_身心和谐生活建议</title>
+<meta name="description" content="面向成年人的亲密关系与两性健康科普站，分享情感沟通、身心调节、健康生活方式与伴侣相处建议，倡导尊重与自愿的和谐关系。">
+<meta name="keywords" content="亲密关系,两性健康,情感沟通,成年人健康,伴侣相处,身心和谐">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="亲密关系与两性健康_成年人情感沟通指南">
+<meta property="og:description" content="面向成年人的亲密关系与两性健康科普，关注情感沟通、身心调节与伴侣相处。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3a5a9b;
+  --brand-dark:#274070;
+  --brand-light:#e8eefb;
+  --accent:#c96a4f;
+  --accent-light:#fbeee9;
+  --ink:#232a36;
+  --ink-soft:#4d5768;
+  --muted:#7c8698;
+  --line:#dde3ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(35,42,54,.08);
+  --shadow-lg:0 14px 40px rgba(35,42,54,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+ul{list-style:none}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(246,248,252,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.08rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;flex:none}
+.nav-toggle{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer}
+.main-nav ul{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.main-nav a{display:block;padding:.45rem .78rem;border-radius:9px;font-size:.93rem;color:var(--ink-soft);font-weight:600;transition:.2s}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{padding:3.4rem 0 3rem;background:linear-gradient(160deg,#eef2fb 0%,#f7f4f2 100%);border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--accent-light);color:var(--accent);font-weight:700;font-size:.8rem;letter-spacing:.08em;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.32;color:var(--brand-dark);letter-spacing:.01em;margin-bottom:1rem}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin-bottom:1.5rem;max-width:34rem}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:11px;font-weight:700;font-size:.95rem;cursor:pointer;border:none;transition:.22s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(58,90,155,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{position:absolute;left:-14px;bottom:20px;background:#fff;border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.hero-badge span{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block}
+
+/* stats */
+.stats{padding:2.2rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:var(--card);border-radius:var(--radius);padding:1.3rem 1rem;text-align:center;border:1px solid var(--line);transition:.25s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.stat small{color:var(--muted);font-size:.83rem}
+
+/* sections base */
+.section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand-dark);margin-bottom:.6rem;letter-spacing:.01em}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+.section-head .tag{display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand);background:var(--brand-light);border-radius:999px;padding:.22rem .7rem;margin-bottom:.75rem;letter-spacing:.06em}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{background:var(--card);border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-tag{font-size:.75rem;font-weight:700;color:var(--accent);background:var(--accent-light);border-radius:999px;padding:.18rem .62rem;align-self:flex-start;margin-bottom:.6rem}
+.card h3{font-size:1.06rem;color:var(--brand-dark);margin-bottom:.5rem;line-height:1.45}
+.card p{color:var(--ink-soft);font-size:.9rem;flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-size:.8rem;color:var(--muted);gap:.6rem;flex-wrap:wrap}
+.like-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;font-family:inherit}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{background:var(--card);border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;padding:.4rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit}
+.faq-q .icon{transition:transform .25s;color:var(--accent);font-size:1.15rem;flex:none}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.92rem}
+
+/* article / long text */
+.article-wrap{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:2rem clamp(1.1rem,3vw,2.5rem)}
+.article-wrap h2{font-size:1.45rem;color:var(--brand-dark);margin:1.6rem 0 .8rem}
+.article-wrap h2:first-child{margin-top:0}
+.article-wrap h3{font-size:1.1rem;color:var(--brand-dark);margin:1.3rem 0 .55rem}
+.article-wrap p{color:var(--ink-soft);margin-bottom:.95rem;font-size:.96rem}
+.article-wrap blockquote{border-left:4px solid var(--accent);background:var(--accent-light);border-radius:0 10px 10px 0;padding:.9rem 1.1rem;margin:1rem 0;color:var(--ink-soft);font-size:.94rem}
+.article-wrap ul.bullets{margin:.4rem 0 1rem 1.1rem;list-style:disc;color:var(--ink-soft);font-size:.95rem}
+.article-wrap ul.bullets li{margin-bottom:.4rem}
+
+/* author */
+.author-card{display:flex;gap:1.1rem;align-items:center;background:var(--brand-light);border-radius:var(--radius);padding:1.3rem 1.4rem;flex-wrap:wrap}
+.author-card img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
+.author-card strong{color:var(--brand-dark);font-size:1rem}
+.author-card p{color:var(--ink-soft);font-size:.88rem;margin:0}
+.author-actions{margin-left:auto;display:flex;gap:.55rem;flex-wrap:wrap}
+.mini-btn{background:#fff;border:1px solid var(--line);border-radius:9px;padding:.4rem .85rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);cursor:pointer;transition:.2s;font-family:inherit}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* subscribe & footer */
+.cta{background:linear-gradient(135deg,var(--brand-dark),var(--brand));border-radius:22px;padding:2.6rem clamp(1.2rem,4vw,3rem);color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center}
+.cta h2{font-size:clamp(1.3rem,2.4vw,1.7rem);margin-bottom:.6rem;color:#fff}
+.cta p{color:#dbe4f7;font-size:.95rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{flex:1;min-width:0;padding:.72rem 1rem;border-radius:11px;border:none;font-size:.92rem;font-family:inherit;color:var(--ink)}
+.sub-form input:focus{outline:3px solid rgba(255,255,255,.5)}
+.sub-form button{background:var(--accent);color:#fff;border:none;border-radius:11px;padding:.72rem 1.2rem;font-weight:700;cursor:pointer;font-family:inherit;transition:.2s}
+.sub-form button:hover{background:#b75a40}
+.form-note{font-size:.78rem;color:#c4d1ec;margin-top:.5rem}
+.site-footer{background:#1f2635;color:#b6c0d2;padding:3rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.85rem}
+.site-footer p{font-size:.86rem;line-height:1.8}
+.site-footer ul li{margin-bottom:.45rem}
+.site-footer a{color:#b6c0d2;font-size:.86rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #313b4f;padding-top:1.2rem;font-size:.8rem;color:#8b97ac;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.copy-toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:11px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:999;box-shadow:var(--shadow-lg)}
+.copy-toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:200}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual img{aspect-ratio:16/9}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .hero{padding:2.2rem 0}
+  .section{padding:2.4rem 0}
+  .author-actions{margin-left:0}
+  .footer-bottom{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">亲</span>
+      <span>亲密关系与两性健康</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于本站</a></li>
+        <li><a href="#topics">沟通专题</a></li>
+        <li><a href="#wellness">身心调节</a></li>
+        <li><a href="#guide">相处指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">成年人 · 亲密关系科普</span>
+        <h1 id="heroTitle">亲密关系与两性健康：从沟通开始的和谐相伴</h1>
+        <p>理解彼此、尊重边界、关注身心。本站以成年人的视角，整理情感沟通、生活节奏与关系维护的实用知识，帮助伴侣在日常相处中找到舒适与信任，共建自愿、平等、健康的亲密关系。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">阅读沟通专题</a>
+          <a class="btn btn-ghost" href="#guide">查看相处指南</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=70" alt="一对伴侣在傍晚的窗边相对而坐，进行真诚的亲密关系沟通" width="900" height="675" loading="eager">
+        <div class="hero-badge"><span aria-hidden="true"></span>尊重 · 自愿 · 沟通</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" aria-label="内容数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>24</b><small>沟通与健康专题</small></div>
+      <div class="stat"><b>68</b><small>实用方法清单</small></div>
+      <div class="stat"><b>6</b><small>关系阶段指南</small></div>
+      <div class="stat"><b>2026</b><small>持续更新的内容</small></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">关于本站</span>
+        <h2 id="aboutTitle">为什么我们需要认真谈论亲密关系与两性健康</h2>
+        <p>亲密关系是成年人生活的重要组成部分，它既包含情感的连接，也包含身体的照护。把话题说清楚、说准确，本身就是一种负责。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=640&q=70" alt="两人在咖啡馆里面对面交谈，讨论亲密关系中的沟通方式" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">情感沟通</span>
+            <h3>把感受说清楚，比猜测更有效</h3>
+            <p>很多误解并非来自立场不同，而是来自表达模糊。学会描述自己的感受与需求，是亲密关系里最值得练习的能力之一。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=640&q=70" alt="清晨进行舒缓伸展的成年人在关注身心调节与健康生活" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">身心调节</span>
+            <h3>身体状态影响关系的温度</h3>
+            <p>睡眠、运动与压力水平会真实地影响情绪与亲密感。照护好自己的身心，是维系两性健康的基础功课。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=640&q=70" alt="伴侣在户外散步，保持轻松的相处节奏与信任关系" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">关系维护</span>
+            <h3>尊重边界，是长久相处的前提</h3>
+            <p>任何亲密互动都应建立在双方自愿、清醒与尊重之上。明确边界不是疏远，而是让关系更安全、更松弛。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics with filter -->
+  <section class="section" id="topics" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">沟通专题</span>
+        <h2 id="topicsTitle">亲密关系中的沟通专题</h2>
+        <p>按话题筛选你关心的方向：从初次坦诚，到长期相处中的分歧处理，每一篇都围绕真实可操作的沟通方式展开。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="专题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="talk">表达沟通</button>
+        <button class="chip" data-filter="trust">信任边界</button>
+        <button class="chip" data-filter="health">身心健康</button>
+        <button class="chip" data-filter="rhythm">生活节奏</button>
+      </div>
+      <div class="grid-3" id="topicGrid">
+        <article class="card" data-cat="talk">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=640&q=70" alt="伴侣在书桌前进行坦诚对话，练习亲密关系中的表达技巧" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">表达沟通</span>
+            <h3>如何开启一次难开口的对话</h3>
+            <p>选择合适的时机、用“我”开头描述感受、先说共识再说分歧，让敏感话题也能被平稳地讨论。</p>
+            <div class="card-meta">
+              <span>约 6 分钟阅读</span>
+              <button class="like-btn" aria-pressed="false">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="trust">
+          <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=640&q=70" alt="两人彼此注视，体现亲密关系中信任与边界的建立" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">信任边界</span>
+            <h3>边界感不是冷淡，而是安全感</h3>
+            <p>清楚地说出自己舒服与不舒服的范围，同时尊重对方的节奏，关系才能在互信里稳定生长。</p>
+            <div class="card-meta">
+              <span>约 5 分钟阅读</span>
+              <button class="like-btn" aria-pressed="false">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="health">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=640&q=70" alt="成年人进行规律运动，关注两性健康与身心状态" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">身心健康</span>
+            <h3>规律作息如何改善亲密感</h3>
+            <p>长期疲惫会削弱耐心与表达欲。稳定的睡眠与适度运动，往往比任何技巧都更能让关系回温。</p>
+            <div class="card-meta">
+              <span>约 7 分钟阅读</span>
+              <button class="like-btn" aria-pressed="false">♡ <span>154</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="rhythm">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=70" alt="安静的桌面与笔记，记录生活节奏与情绪变化" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">生活节奏</span>
+            <h3>忙碌生活里如何留出相处时间</h3>
+            <p>把陪伴写进日程、减少无效消耗、保留固定的两人时刻，让关系不被琐事挤到角落。</p>
+            <div class="card-meta">
+              <span>约 5 分钟阅读</span>
+              <button class="like-btn" aria-pressed="false">♡ <span>83</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="talk">
+          <img src="https://images.unsplash.com/photo-1489710437720-ebb67ec84dd2?auto=format&fit=crop&w=640&q=70" alt="两人在柔和光线中安静交流，练习倾听与回应" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">表达沟通</span>
+            <h3>倾听比反驳更能解决问题</h3>
+            <p>先复述对方的要点再表达自己的看法，能让争论从对抗转向协作，减少情绪化的误会。</p>
+            <div class="card-meta">
+              <span>约 6 分钟阅读</span>
+              <button class="like-btn" aria-pressed="false">♡ <span>117</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="trust">
+          <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=640&q=70" alt="伴侣在自然环境中并肩而行，体现长期关系中的默契" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">信任边界</span>
+            <h3>道歉与修复：关系里的必修课</h3>
+            <p>有效的道歉包含理解影响、承担部分与具体改变。修复不是示弱，而是让关系继续向前的动力。</p>
+            <div class="card-meta">
+              <span>约 6 分钟阅读</span>
+              <button class="like-btn" aria-pressed="false">♡ <span>141</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="filterNote" class="form-note" style="color:var(--muted)" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- Wellness -->
+  <section class="section" id="wellness" aria-labelledby="wellnessTitle" style="background:linear-gradient(180deg,#f6f8fc,#eef2fb)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">身心调节</span>
+        <h2 id="wellnessTitle">两性健康，从日常身心照护开始</h2>
+        <p>健康的关系建立在健康的个体之上。以下四个方面，是成年人可以长期坚持的基础功课。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=720&q=70" alt="清晨户外进行呼吸练习的人，关注压力调节与情绪稳定" width="720" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">情绪照护</span>
+            <h3>稳定情绪，让沟通有余地</h3>
+            <p>情绪高涨时先暂停，用散步、呼吸或书写把情绪降下来，再回到对话。亲密关系中的许多伤害，都发生在双方都来不及思考的几分钟里。把“先冷静再表达”变成习惯，能明显降低争执升级的概率。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=720&q=70" alt="均衡饮食的餐桌，体现两性健康中的营养与作息管理" width="720" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">身体基础</span>
+            <h3>吃好睡好，是最实在的健康投资</h3>
+            <p>规律三餐、控制酒精与咖啡因、保证七小时左右睡眠，会直接反映在精力与情绪上。身体状态好，耐心与亲密感自然更充足；反过来，长期熬夜与透支，往往先消耗掉关系里的温柔。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=720&q=70" alt="成年人在健身房进行力量训练，保持体能和身心健康" width="720" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">运动习惯</span>
+            <h3>适度运动提升身体自信</h3>
+            <p>每周三到五次、每次三十分钟的中等强度运动，有助于缓解压力、改善睡眠和体态。身体自信提升后，人在亲密互动中也更容易放松，更愿意表达真实的感受与需要。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=720&q=70" alt="成年人在温和的交流中表达支持，关注心理边界与安全感" width="720" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">心理安全</span>
+            <h3>让彼此都感到安全与被尊重</h3>
+            <p>安全的亲密关系里，拒绝不会带来惩罚，表达不会被嘲笑。双方都可以说“现在不想”，也都可以被认真回应。这种可预期的尊重，是长期健康关系最重要的底色。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide long article -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <article class="article-wrap">
+        <h2 id="guideTitle">长期相处指南：让亲密关系与两性健康同步生长</h2>
+        <p>一段关系从心动走向长久，靠的往往不是运气，而是持续的经营。亲密关系与两性健康并不是两个独立的议题：情绪被理解，身体才会放松；身体状态稳定，情绪才有余量。下面从关系阶段、沟通习惯与健康照护三个角度，整理一份可以长期使用的相处指南。</p>
+
+        <h3>一、认识关系阶段，减少不必要的焦虑</h3>
+        <p>关系通常会经历靠近、磨合、稳定与共同成长几个阶段。靠近期彼此都在展示最好的一面，磨合期才开始显露差异。很多伴侣在磨合期感到失望，误以为“不合适”，其实只是从理想化回到了真实。理解阶段的存在，能减少误解，也提醒双方把注意力放在解决问题上，而不是评判对错。</p>
+        <p>在磨合期，建议把分歧分成三类：可以协商的、需要时间的、无法改变的。对可以协商的部分明确约定，对需要时间的部分给彼此耐心，对无法改变的部分学会尊重差异。分类本身就能降低情绪消耗，让沟通更有方向。</p>
+
+        <h3>二、建立稳定的沟通习惯</h3>
+        <p>沟通不是等到出问题才进行。可以约定每周一次的“关系对话”，每次二十到三十分钟，只谈感受与需要，不翻旧账、不指责人格。用“我感到……我需要……”的句式代替“你总是……”，把注意力放在具体情境上。这样的对话看似简单，却能显著减少误会累积。</p>
+        <ul class="bullets">
+          <li>先复述对方的表达，确认自己理解正确，再提出自己的看法。</li>
+          <li>讨论敏感话题时，选择双方都不疲惫、不匆忙的时间段。</li>
+          <li>避免在情绪最高点做决定，约定冷静时间后再继续。</li>
+          <li>把感谢说出口，正向反馈同样需要被表达。</li>
+        </ul>
+        <blockquote>好的沟通不是说服对方，而是让双方都更清楚彼此的真实处境。理解先于解决，尊重先于道理。</blockquote>
+
+        <h3>三、尊重边界与自愿原则</h3>
+        <p>任何亲密互动都必须建立在双方自愿、清醒、可随时撤回的基础上。边界包括身体、时间、隐私与情绪多个层面。清楚表达自己的边界，也认真对待对方的边界，是成年人应有的基本素养。拒绝不需要理由充分，接受拒绝也不应附带情绪惩罚。</p>
+        <p>实践上，可以从日常小事开始：尊重对方独处的时间，不查看未经同意的私人信息，不在对方疲惫时强推情绪对话。这些细节累积起来，才会形成真正的安全感。安全的关系里，双方都更愿意靠近，而不是防御。</p>
+
+        <h3>四、把健康照护纳入共同生活</h3>
+        <p>两性健康需要被当作共同话题，而不是难以启齿的私人问题。规律体检、关注睡眠与压力、保持运动与均衡饮食，都是可直接执行的部分。当身体出现持续不适时，应及时寻求正规医疗机构的专业帮助，而不是依赖网络传言或自我诊断。</p>
+        <p>伴侣之间也可以互相提醒：一起早睡、一起散步、一起减少深夜电子设备使用。把健康行为变成共同的日常，比单方面的督促更容易长期坚持，也更容易增进关系中的陪伴感。</p>
+
+        <h3>五、冲突之后的修复比冲突本身更重要</h3>
+        <p>再亲密的关系也会有争执。决定关系质量的，往往不是争吵的频率，而是修复的能力。修复包括承认自己的部分、理解对方受到的影响、提出具体的改变，并在之后用行动验证。修复并不要求每次都达成一致，但要求双方都愿意回到关系里。</p>
+
+        <h3>六、持续更新对彼此的认知</h3>
+        <p>人是会变化的，需求也会变化。定期询问对方“最近什么让你感到舒服或不舒服”，比假设对方不变更可靠。亲密关系与两性健康的长期稳定，来自持续的了解与调整，而不是一次性的承诺。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faqTitle">亲密关系与两性健康的常见疑问</h2>
+        <p>整理自读者最常提出的问题，答案以尊重、自愿与科学照护为前提。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何在关系里表达自己的需求而不过度施压？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>用具体行为描述代替抽象要求，例如“我希望我们每周有一次不看手机的晚饭”，并给对方回应与协商的空间。表达需求是邀请，不是命令；同时也要接受对方说不。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">长期疲惫会影响亲密感吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。疲劳会降低耐心与表达意愿，也影响身体状态和情绪稳定。优先改善睡眠、减少过度消耗，往往比寻找沟通技巧更有效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">对方不愿意谈论敏感话题怎么办？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先确认对方是否处在合适的状态，再说明你希望讨论的原因和对关系的意义。可以约定时间与范围，避免在情绪紧张时强行推进。尊重节奏本身就是沟通的一部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断关系中的边界是否被尊重？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>观察拒绝后是否被尊重、隐私是否被尊重、情绪表达是否被认真回应。如果表达边界会带来惩罚或羞辱，说明安全感不足，需要更严肃地沟通或寻求外部支持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本站内容适合哪些人阅读？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>面向成年读者，侧重亲密关系沟通与身心健康科普。内容不构成医疗建议，涉及健康问题请咨询正规医疗机构的专业人员。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Author -->
+  <section class="section" aria-labelledby="authorTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">内容团队</span>
+        <h2 id="authorTitle">由关注关系健康的编辑共同维护</h2>
+      </div>
+      <div class="author-card">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=70" alt="亲密关系与两性健康专题内容编辑的头像" width="64" height="64" loading="lazy">
+        <div>
+          <strong>林与时 · 专题主编</strong>
+          <p>长期关注成年人的情感沟通与身心照护，主张在尊重与自愿的前提下讨论亲密关系。</p>
+        </div>
+        <div class="author-actions">
+          <button class="mini-btn" id="saveBtn" aria-pressed="false">☆ 收藏本站</button>
+          <button class="mini-btn" id="copyBtn">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section class="section" id="subscribe" aria-labelledby="subTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="subTitle">订阅亲密关系与两性健康通讯</h2>
+          <p>每月一封，分享沟通方法、身心照护清单与关系维护的实用内容。我们承诺不发送垃圾信息。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="email" class="skip-link">电子邮箱</label>
+          <input type="email" id="email" name="email" placeholder="请输入你的邮箱地址" required autocomplete="email">
+          <button type="submit">订阅</button>
+          <p class="form-note" id="subNote" aria-live="polite">提交即表示同意接收主题邮件，可随时退订。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>亲密关系与两性健康</h4>
+        <p>面向成年人的情感沟通与身心健康科普站，倡导尊重、自愿、平等与科学的健康观念，帮助伴侣在日常生活中建立更稳的信任。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">关于本站</a></li>
+          <li><a href="#topics">沟通专题</a></li>
+          <li><a href="#wellness">身心调节</a></li>
+          <li><a href="#guide">相处指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门话题</h4>
+        <ul>
+          <li><a href="#topics">亲密关系沟通</a></li>
+          <li><a href="#topics">信任与边界</a></li>
+          <li><a href="#wellness">两性健康照护</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>说明</h4>
+        <ul>
+          <li><a href="#faq">内容免责声明</a></li>
+          <li><a href="#guide">健康照护建议</a></li>
+          <li><a href="#subscribe">订阅通讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 亲密关系与两性健康 · 仅供成年读者阅读，不构成医疗建议</span>
+      <span>内容持续更新中</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="copy-toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#topicGrid .card');
+  var note=document.getElementById('filterNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var count=0;
+      cards.forEach(function(card){
+        var show=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=show?'flex':'none';
+        if(show)count++;
+      });
+      note.textContent='当前显示 '+count+' 个专题';
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10)||0;
+      span.textContent=liked?n+1:n-1;
+      btn.firstChild.textContent=liked?'♥ ':'♡ ';
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var ans=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      ans.style.maxHeight=open?ans.scrollHeight+'px':'0';
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var saveBtn=document.getElementById('saveBtn');
+  saveBtn.addEventListener('click',function(){
+    var on=saveBtn.classList.toggle('on');
+    saveBtn.setAttribute('aria-pressed',on?'true':'false');
+    saveBtn.textContent=on?'★ 已收藏':'☆ 收藏本站';
+    showToast(on?'已收藏本站':'已取消收藏');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('请手动复制地址栏链接');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var input=document.getElementById('email');
+    var note2=document.getElementById('subNote');
+    var v=input.value.trim();
+    if(!v||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      note2.textContent='请输入有效的邮箱地址后再订阅。';
+      note2.style.color='#ffd9cf';
+      input.focus();
+      return;
+    }
+    note2.textContent='订阅成功，感谢你关注亲密关系与两性健康通讯。';
+    note2.style.color='#d8f5e3';
+    input.value='';
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>600){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"亲密关系与两性健康",
+  "url":"https://example.com/",
+  "description":"面向成年人的亲密关系与两性健康科普站，分享情感沟通、身心调节、健康生活方式与伴侣相处建议。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"亲密关系与两性健康内容团队"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>

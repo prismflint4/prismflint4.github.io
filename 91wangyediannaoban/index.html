@@ -1,0 +1,977 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91网页电脑版_电脑端网页版入口_91网页在线使用指南</title>
+<meta name="description" content="91网页电脑版聚合桌面端网页访问入口、使用指南与常见问题解析，帮助用户在电脑浏览器上高效打开91网页并了解功能与体验要点。">
+<meta name="keywords" content="91网页电脑版,电脑端网页版入口,91网页在线使用指南,网页版客户端">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1f4e79">
+<link rel="canonical" href="https://www.example-91web.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91网页电脑版",
+  "alternateName": "91网页电脑端",
+  "url": "https://www.example-91web.com/",
+  "description": "91网页电脑版资讯与使用指南，介绍电脑端网页访问方式、功能说明与常见问题。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91网页电脑版",
+    "url": "https://www.example-91web.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb8;
+  --brand-soft:#e8f1f8;
+  --accent:#e08b2d;
+  --accent-soft:#fdf1e2;
+  --ink:#1c2733;
+  --ink-2:#44586b;
+  --ink-3:#6b7f92;
+  --line:#d7e2ec;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,78,121,.10);
+  --shadow-lg:0 14px 40px rgba(31,78,121,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+p{margin:0 0 1em}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* 顶部条 */
+.topbar{background:var(--brand);color:#dce9f4;font-size:13px}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:38px;flex-wrap:wrap}
+.topbar a{color:#dce9f4}
+.topbar a:hover{color:#fff}
+.topbar .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#67d18b;margin-right:7px;vertical-align:middle}
+
+/* 导航 */
+.header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--brand);letter-spacing:.5px;text-decoration:none}
+.logo:hover{text-decoration:none}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:13px;font-weight:800;letter-spacing:0}
+.logo small{display:block;font-size:11px;color:var(--ink-3);font-weight:500;letter-spacing:0}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0}
+.nav-links a{display:block;padding:8px 12px;border-radius:9px;color:var(--ink-2);font-size:14.5px;font-weight:500;text-decoration:none;transition:.18s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;outline:none}
+.nav-links a.active{color:var(--brand);background:var(--brand-soft);font-weight:700}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.btn{border:0;cursor:pointer;font-family:inherit;font-size:14px;font-weight:600;border-radius:10px;padding:10px 16px;transition:.18s;display:inline-flex;align-items:center;gap:7px;text-decoration:none}
+.btn:hover{text-decoration:none}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#173e60;transform:translateY(-1px);box-shadow:var(--shadow)}
+.btn-ghost{background:var(--brand-soft);color:var(--brand)}
+.btn-ghost:hover{background:#d8e8f4}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#c9781f}
+.btn:focus-visible{outline:3px solid rgba(47,127,184,.45);outline-offset:2px}
+.nav-toggle{display:none;background:var(--brand-soft);color:var(--brand);border:0;width:42px;height:42px;border-radius:10px;font-size:20px;cursor:pointer;align-items:center;justify-content:center}
+
+@media(max-width:960px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:stretch;
+    padding:10px 16px 18px;gap:2px;border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-toggle{display:inline-flex}
+  .nav-actions .btn-ghost{display:none}
+}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eef5fa 0%,#f6f9fc 55%,#eaf2f9 100%);padding:64px 0 56px}
+.hero::before{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-200px;border-radius:50%;background:radial-gradient(circle at center,rgba(47,127,184,.16),rgba(47,127,184,0) 70%)}
+.hero::after{content:"";position:absolute;width:360px;height:360px;left:-120px;bottom:-180px;border-radius:50%;background:radial-gradient(circle at center,rgba(224,139,45,.14),rgba(224,139,45,0) 70%)}
+.hero .container{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--brand);font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(28px,4vw,44px);line-height:1.25;letter-spacing:-.5px;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--brand-2);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:9px;background:rgba(224,139,45,.25);border-radius:4px;z-index:-1}
+.hero-lead{font-size:17px;color:var(--ink-2);max-width:560px;margin-bottom:26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap;border-top:1px solid rgba(31,78,121,.14);padding-top:20px}
+.hero-stats .num{font-size:24px;font-weight:800;color:var(--brand);line-height:1.1}
+.hero-stats .lab{font-size:13px;color:var(--ink-3)}
+.hero-visual{position:relative}
+.browser-card{background:#fff;border-radius:16px;box-shadow:var(--shadow-lg);border:1px solid var(--line);overflow:hidden;transform:rotate(.6deg);transition:transform .35s}
+.browser-card:hover{transform:rotate(0) translateY(-4px)}
+.browser-bar{display:flex;align-items:center;gap:6px;padding:11px 14px;background:#f1f6fa;border-bottom:1px solid var(--line)}
+.browser-bar i{width:10px;height:10px;border-radius:50%;background:#c9d8e4;display:inline-block}
+.browser-bar i:nth-child(1){background:#e08b2d}
+.browser-bar i:nth-child(2){background:#e3c14b}
+.browser-bar i:nth-child(3){background:#67d18b}
+.browser-url{margin-left:10px;flex:1;background:#fff;border:1px solid var(--line);border-radius:7px;font-size:11.5px;color:var(--ink-3);padding:4px 10px}
+.browser-body{padding:18px 16px 22px}
+.mock-hero{height:64px;border-radius:10px;background:linear-gradient(120deg,var(--brand),var(--brand-2));margin-bottom:12px;position:relative}
+.mock-hero::after{content:"";position:absolute;left:14px;top:24px;width:120px;height:9px;border-radius:5px;background:rgba(255,255,255,.7)}
+.mock-hero::before{content:"";position:absolute;left:14px;bottom:12px;width:70px;height:7px;border-radius:4px;background:rgba(255,255,255,.4)}
+.mock-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.mock-grid span{height:46px;border-radius:8px;background:#eef4f9;border:1px solid #e1ebf3;display:block}
+.mock-lines{margin-top:12px;display:grid;gap:7px}
+.mock-lines span{height:8px;border-radius:4px;background:#eef4f9;display:block}
+.mock-lines span:nth-child(1){width:92%}
+.mock-lines span:nth-child(2){width:78%}
+.mock-lines span:nth-child(3){width:64%}
+.badge-float{position:absolute;background:#fff;border-radius:12px;box-shadow:var(--shadow);border:1px solid var(--line);padding:10px 14px;font-size:12.5px;font-weight:700;color:var(--brand);display:flex;align-items:center;gap:8px}
+.badge-float .ico{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:13px;color:#fff;background:var(--accent)}
+.badge-float.b1{right:-6px;top:-16px}
+.badge-float.b2{left:-8px;bottom:-16px;color:var(--ink)}
+
+@media(max-width:900px){
+  .hero{padding:44px 0}
+  .hero .container{grid-template-columns:1fr;gap:36px}
+  .hero-visual{max-width:460px;margin:0 auto;width:100%}
+  .badge-float.b1{right:0}
+  .badge-float.b2{left:0}
+}
+@media(max-width:560px){
+  .hero-stats{gap:18px}
+  .badge-float{font-size:11.5px;padding:8px 10px}
+}
+
+/* 通用 section */
+.section{padding:64px 0}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:720px;margin-bottom:38px}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:13px;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px;display:block}
+.section-head h2{font-size:clamp(23px,3vw,32px);letter-spacing:-.4px}
+.section-head p{color:var(--ink-2);font-size:15.5px;margin-bottom:0}
+
+/* 特色卡片 */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.feature-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;transition:.2s;position:relative;overflow:hidden}
+.feature-card::after{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--brand-2);transition:.3s}
+.feature-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c4d9e9}
+.feature-card:hover::after{width:100%}
+.feature-ico{width:46px;height:46px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:21px;margin-bottom:14px}
+.feature-card h3{font-size:16.5px;margin-bottom:6px}
+.feature-card p{font-size:14px;color:var(--ink-2);margin:0}
+@media(max-width:1024px){.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.feature-grid{grid-template-columns:1fr}}
+
+/* 指南时间线 */
+.guide-layout{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px;align-items:start}
+.steps{list-style:none;margin:0;padding:0;counter-reset:step}
+.steps li{position:relative;padding:0 0 26px 58px;border-left:2px dashed var(--line);margin-left:18px}
+.steps li:last-child{border-left-color:transparent;padding-bottom:0}
+.steps li::before{counter-increment:step;content:counter(step,decimal-leading-zero);position:absolute;left:-19px;top:-2px;width:36px;height:36px;border-radius:50%;background:#fff;border:2px solid var(--brand-2);color:var(--brand);display:grid;place-items:center;font-size:13px;font-weight:800}
+.steps h3{font-size:16.5px;margin-bottom:6px}
+.steps p{font-size:14.5px;color:var(--ink-2);margin:0}
+.guide-panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.guide-panel h3{font-size:18px;margin-bottom:14px}
+.guide-panel ul{margin:0 0 18px;padding-left:20px;color:var(--ink-2);font-size:14.5px}
+.guide-panel li{margin-bottom:8px}
+.note-box{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:8px;padding:14px 16px;font-size:13.5px;color:#7a4a12}
+@media(max-width:900px){.guide-layout{grid-template-columns:1fr;gap:34px}}
+
+/* 筛选区 */
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px;align-items:center}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);font-family:inherit;font-size:13.5px;font-weight:600;padding:7px 15px;border-radius:999px;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(47,127,184,.4);outline-offset:2px}
+.search-wrap{position:relative;flex:1;min-width:200px;max-width:340px;margin-left:auto}
+.search-wrap input{width:100%;border:1px solid var(--line);border-radius:10px;padding:9px 14px 9px 38px;font-family:inherit;font-size:14px;background:#fff;color:var(--ink);transition:.18s}
+.search-wrap input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,127,184,.16)}
+.search-wrap .ico{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:14px;pointer-events:none}
+.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.topic-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.22s;display:flex;flex-direction:column}
+.topic-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c4d9e9}
+.topic-thumb{height:132px;background:linear-gradient(130deg,#dfeaf3,#edf4fa);display:grid;place-items:center;color:var(--brand);font-weight:800;font-size:14px;letter-spacing:1px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.topic-thumb span{position:relative;z-index:2}
+.topic-thumb::after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:rgba(47,127,184,.10);right:-40px;bottom:-40px}
+.topic-body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.topic-tag{font-size:11.5px;font-weight:800;color:var(--accent);letter-spacing:1px;margin-bottom:8px;text-transform:uppercase}
+.topic-body h3{font-size:16px;margin-bottom:8px}
+.topic-body p{font-size:13.8px;color:var(--ink-2);flex:1;margin-bottom:14px}
+.topic-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:12px}
+.meta{font-size:12.5px;color:var(--ink-3)}
+.like-btn{background:transparent;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-family:inherit;font-size:12.5px;font-weight:700;color:var(--ink-3);cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.18s}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.liked{background:#fdecea;border-color:#f2b8b0;color:#c0392b}
+.like-btn:focus-visible{outline:3px solid rgba(47,127,184,.4);outline-offset:2px}
+.empty-msg{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:40px 0;font-size:14.5px}
+@media(max-width:1024px){.topic-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.topic-grid{grid-template-columns:1fr}.search-wrap{max-width:none;margin-left:0;width:100%}}
+
+/* 解析列表 */
+.insight-list{display:grid;gap:16px}
+.insight-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;display:grid;grid-template-columns:64px 1fr;gap:20px;transition:.2s}
+.insight-item:hover{box-shadow:var(--shadow);border-color:#c4d9e9}
+.insight-date{background:var(--brand-soft);border-radius:10px;text-align:center;padding:10px 6px;color:var(--brand);align-self:start}
+.insight-date .d{font-size:20px;font-weight:800;line-height:1.1}
+.insight-date .m{font-size:11.5px;color:var(--ink-3)}
+.insight-item h3{font-size:16.5px;margin-bottom:6px}
+.insight-item p{font-size:14px;color:var(--ink-2);margin:0}
+.insight-item .insight-foot{margin-top:10px;font-size:12.5px;color:var(--ink-3);display:flex;gap:14px;flex-wrap:wrap}
+@media(max-width:560px){.insight-item{grid-template-columns:1fr;gap:12px}.insight-date{display:flex;align-items:center;gap:8px;justify-content:flex-start;padding:6px 12px;width:max-content}.insight-date .d{font-size:14px}}
+
+/* 数据/评价 */
+.trust-wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.trust-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;position:relative}
+.trust-card .q{font-size:30px;color:var(--brand-soft);font-weight:800;line-height:1;position:absolute;top:16px;right:20px}
+.trust-card p{font-size:14.3px;color:var(--ink-2);position:relative;z-index:1}
+.trust-card .who{display:flex;align-items:center;gap:10px;margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;display:grid;place-items:center;font-size:13px;font-weight:800}
+.who .name{font-size:13.5px;font-weight:700;color:var(--ink)}
+.who .loc{font-size:12px;color:var(--ink-3)}
+@media(max-width:900px){.trust-wrap{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;transition:.2s}
+.faq-item.open{border-color:#b9d3e6;box-shadow:var(--shadow)}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;font-family:inherit;font-size:15.5px;font-weight:700;color:var(--ink);padding:18px 52px 18px 20px;cursor:pointer;position:relative;line-height:1.5}
+.faq-q::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:20px;font-weight:400;color:var(--brand-2);transition:.25s}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-q:focus-visible{outline:3px solid rgba(47,127,184,.4);outline-offset:-3px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 20px 18px;margin:0;font-size:14.3px;color:var(--ink-2)}
+
+/* CTA */
+.cta-band{background:linear-gradient(120deg,var(--brand),#2a6a9e);color:#fff;border-radius:18px;padding:44px 40px;display:grid;grid-template-columns:1.4fr .6fr;gap:28px;align-items:center;box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+.cta-band::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.07);right:-90px;bottom:-140px}
+.cta-band h2{color:#fff;font-size:clamp(21px,2.6vw,28px);margin-bottom:10px}
+.cta-band p{color:#d5e6f3;font-size:14.5px;margin-bottom:0}
+.cta-actions{display:flex;flex-direction:column;gap:10px;position:relative;z-index:2}
+.cta-actions .btn{justify-content:center}
+.cta-actions .btn-light{background:#fff;color:var(--brand)}
+.cta-actions .btn-light:hover{background:#eaf2f9}
+@media(max-width:760px){.cta-band{grid-template-columns:1fr;padding:32px 24px}}
+
+/* 页脚 */
+.footer{background:#132c42;color:#b9cddd;padding:52px 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.12)}
+.footer h3{color:#fff;font-size:15px;margin-bottom:14px}
+.footer p{font-size:13.5px;color:#a5bdcf;margin-bottom:10px}
+.footer ul{list-style:none;margin:0;padding:0}
+.footer li{margin-bottom:9px}
+.footer a{color:#b9cddd;font-size:13.5px}
+.footer a:hover{color:#fff}
+.footer .logo{color:#fff;margin-bottom:12px}
+.footer .logo small{color:#8fa9bd}
+.footer-bottom{padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#8fa9bd}
+@media(max-width:860px){.footer-grid{grid-template-columns:1fr 1fr;gap:26px}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* 回到顶部 & Toast */
+.to-top{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:18px;cursor:pointer;box-shadow:var(--shadow-lg);display:grid;place-items:center;opacity:0;visibility:hidden;transform:translateY(12px);transition:.25s;z-index:80}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:#173e60}
+.to-top:focus-visible{outline:3px solid rgba(224,139,45,.6);outline-offset:2px}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);background:#132c42;color:#fff;font-size:13.5px;padding:11px 20px;border-radius:10px;box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:.28s;z-index:100;max-width:90vw;text-align:center}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span><span class="dot"></span>专注电脑端网页访问体验 · 指南更新至 2026 年 12 月</span>
+    <span><a href="#faq">常见问题</a> · <a href="#guide">使用指南</a></span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a href="#top" class="logo" aria-label="91网页电脑版 首页">
+        <span class="logo-mark">91</span>
+        <span>91网页电脑版<small>电脑端访问与使用指南</small></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features" class="active">电脑端特色</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#topics">精选内容</a></li>
+        <li><a href="#insight">深度解析</a></li>
+        <li><a href="#voices">用户评价</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#topics" class="btn btn-ghost">浏览内容</a>
+        <a href="#subscribe" class="btn btn-primary">订阅更新</a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div>
+        <span class="eyebrow">桌面端体验 · 大屏更舒适</span>
+        <h1 id="hero-title">91网页电脑版，让电脑浏览更<em>顺手高效</em></h1>
+        <p class="hero-lead">面向习惯使用电脑的用户，91网页电脑版整合网页端访问入口、操作要点与体验提示，帮助你在浏览器中更方便地查看内容、整理入口与保持桌面端的清晰视野。大屏布局、键鼠操作与多标签并行，正是电脑端网页的核心价值。</p>
+        <div class="hero-cta">
+          <a href="#guide" class="btn btn-primary">查看使用指南 →</a>
+          <a href="#topics" class="btn btn-ghost">浏览精选内容</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="num">6 类</div><div class="lab">电脑端使用场景</div></div>
+          <div><div class="num">20+</div><div class="lab">操作与排障要点</div></div>
+          <div><div class="num">2026</div><div class="lab">指南持续更新</div></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="browser-card">
+          <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">91 网页电脑版 · 桌面浏览窗口</span></div>
+          <div class="browser-body">
+            <div class="mock-hero"></div>
+            <div class="mock-grid"><span></span><span></span><span></span></div>
+            <div class="mock-lines"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="badge-float b1"><span class="ico">✓</span>大屏排版更清晰</div>
+        <div class="badge-float b2"><span class="ico">⌨</span>键鼠操作更高效</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 电脑端特色 -->
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Desktop Advantage</span>
+        <h2 id="features-title">为什么电脑版网页体验更从容</h2>
+        <p>与手机屏幕相比，电脑端拥有更宽的可视区域和更精准的输入方式。91网页电脑版围绕桌面浏览习惯整理要点，让信息密度、操作节奏和阅读舒适度更平衡。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-ico">🖥</div>
+          <h3>宽屏信息布局</h3>
+          <p>电脑端可同时容纳更多栏目与摘要信息，浏览时无需频繁上下翻找，一屏内即能获取更完整的上下文。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-ico">⌨</div>
+          <h3>键鼠精细操作</h3>
+          <p>鼠标悬停与键盘快捷键让切换、返回与聚焦更加迅速，长期使用时手腕负担更小，操作反馈也更明确。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-ico">🗂</div>
+          <h3>多标签并行</h3>
+          <p>借助浏览器标签页管理，可将多个入口分类保存，形成属于自己的电脑端访问清单，减少重复搜索。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-ico">🔗</div>
+          <h3>链接便于收藏分享</h3>
+          <p>电脑端复制链接、收藏书签与整理文件夹更为便捷，适合把常用网页入口固化为个人工作流的一部分。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-ico">🔍</div>
+          <h3>页面缩放自如</h3>
+          <p>通过浏览器缩放比例调整文字与元素大小，在不同分辨率屏幕上都能找到适合自己阅读的显示比例。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-ico">🧭</div>
+          <h3>导航结构清晰</h3>
+          <p>桌面端侧栏与顶部导航同时可见，配合页内锚点，可快速在章节之间跳转，阅读长内容时更省力。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-ico">🛡</div>
+          <h3>浏览器安全提示</h3>
+          <p>现代浏览器会在地址栏提示连接状态与安全信息，电脑端更容易看清这些提示，及时判断访问情况。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-ico">📚</div>
+          <h3>资料整理归档</h3>
+          <p>桌面文件系统便于保存网页快照与笔记内容，配合书签分类，可让零散信息沉淀成可复用的资料库。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section class="section alt" id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Getting Started</span>
+        <h2 id="guide-title">电脑端使用指南：从上手到熟练</h2>
+        <p>把电脑端访问拆成四步：打开浏览器、确认入口、调整显示、形成习惯。下面是长期使用者总结的流程要点。</p>
+      </div>
+      <div class="guide-layout">
+        <ol class="steps">
+          <li>
+            <h3>选择合适的桌面浏览器</h3>
+            <p>建议使用近期版本的主流桌面浏览器，保持组件与安全补丁更新。新版浏览器对网页排版与脚本执行支持更完整，减少显示异常的概率。</p>
+          </li>
+          <li>
+            <h3>确认访问入口与地址</h3>
+            <p>在地址栏输入或点击已保存的书签进入页面，注意核对域名与地址栏提示，避免误入相似拼写的页面造成困惑。</p>
+          </li>
+          <li>
+            <h3>调整页面缩放与窗口</h3>
+            <p>使用组合键缩放页面比例，或最大化窗口获得完整布局。对文字较小的区域适度放大，保持阅读距离舒适，减少长时间用眼压力。</p>
+          </li>
+          <li>
+            <h3>建立你的常用清单</h3>
+            <p>将常访问的页面加入书签文件夹，按主题命名分类；需要对比内容时用多标签并行查看，形成稳定的电脑端使用节奏。</p>
+          </li>
+        </ol>
+        <div class="guide-panel">
+          <h3>桌面端实用清单</h3>
+          <ul>
+            <li>浏览器保持自动更新，定期清理缓存与无用扩展</li>
+            <li>为书签建立分类文件夹，避免长期堆积难以查找</li>
+            <li>使用全屏或无干扰模式，集中注意力阅读长内容</li>
+            <li>开启浏览器同步，可在多台电脑间保持一致的书签</li>
+            <li>遇到显示异常时，先尝试刷新、缩放与切换渲染模式</li>
+            <li>定期检查系统时间与网络环境，避免连接提示异常</li>
+          </ul>
+          <div class="note-box">提示：不同浏览器的菜单名称略有差异，快捷键与缩放方式通常可在设置中查看。若页面布局错乱，可尝试关闭影响样式的扩展后再确认。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选内容（筛选 + 搜索 + 点赞） -->
+  <section class="section" id="topics" aria-labelledby="topics-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Selected Topics</span>
+        <h2 id="topics-title">精选内容：围绕电脑版网页的实用话题</h2>
+        <p>按主题筛选你关心的内容，或输入关键词快速定位。下面的话题聚焦电脑端访问体验、排障方法与使用习惯。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="entry">访问入口</button>
+        <button class="chip" data-filter="display">显示设置</button>
+        <button class="chip" data-filter="habit">使用习惯</button>
+        <button class="chip" data-filter="safety">安全提示</button>
+        <div class="search-wrap">
+          <span class="ico" aria-hidden="true">🔎</span>
+          <input type="search" id="topicSearch" placeholder="搜索话题，如：书签、缩放" aria-label="搜索话题">
+        </div>
+      </div>
+
+      <div class="topic-grid" id="topicGrid">
+
+        <article class="topic-card" data-cat="entry" data-keywords="地址栏 书签 域名 入口 浏览器">
+          <div class="topic-thumb"><span>访问入口</span></div>
+          <div class="topic-body">
+            <div class="topic-tag">访问入口</div>
+            <h3>把电脑端入口固定成书签</h3>
+            <p>相比每次都重新输入地址，把91网页电脑版入口加入浏览器书签栏是更省事的方式。建议单独建一个文件夹，命名带主题，避免与工作书签混在一起。</p>
+            <div class="topic-foot">
+              <span class="meta">2026-11-28</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="display" data-keywords="缩放 分辨率 字体 窗口 显示">
+          <div class="topic-thumb"><span>显示设置</span></div>
+          <div class="topic-body">
+            <div class="topic-tag">显示设置</div>
+            <h3>页面缩放多少比例更舒服</h3>
+            <p>13 英寸笔记本常用 100% 至 110%，大屏显示器可根据观看距离调到 110% 至 125%。关键是让正文每行字数落在适中区间，减少来回扫视。</p>
+            <div class="topic-foot">
+              <span class="meta">2026-11-22</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="habit" data-keywords="多标签 标签页 整理 习惯 工作流">
+          <div class="topic-thumb"><span>使用习惯</span></div>
+          <div class="topic-body">
+            <div class="topic-tag">使用习惯</div>
+            <h3>多标签并行的整理方法</h3>
+            <p>标签页开太多反而降低效率。可以按“临时查看”和“长期保留”分开管理，每天收尾时关闭临时标签，把重要页面固定为常驻标签。</p>
+            <div class="topic-foot">
+              <span class="meta">2026-11-15</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">174</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="safety" data-keywords="安全 地址栏 提示 域名 连接">
+          <div class="topic-thumb"><span>安全提示</span></div>
+          <div class="topic-body">
+            <div class="topic-tag">安全提示</div>
+            <h3>看懂地址栏里的安全提示</h3>
+            <p>电脑端地址栏会显示连接状态与域名信息。访问前习惯性看一眼域名拼写，不轻信来源不明的跳转链接，是比较基础也很有效的防护习惯。</p>
+            <div class="topic-foot">
+              <span class="meta">2026-11-08</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">83</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="display" data-keywords="全屏 无干扰 阅读模式 排版">
+          <div class="topic-thumb"><span>显示设置</span></div>
+          <div class="topic-body">
+            <div class="topic-tag">显示设置</div>
+            <h3>用全屏模式专注阅读</h3>
+            <p>开启全屏可隐藏多余工具栏，让页面占据整个屏幕。配合浏览器阅读模式，正文排版会更聚焦，适合在电脑前处理较长篇幅的内容。</p>
+            <div class="topic-foot">
+              <span class="meta">2026-10-30</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">61</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="entry" data-keywords="快捷键 键盘 输入 地址栏 搜索">
+          <div class="topic-thumb"><span>访问入口</span></div>
+          <div class="topic-body">
+            <div class="topic-tag">访问入口</div>
+            <h3>键盘快捷键提升切换速度</h3>
+            <p>善用新建标签、切换标签、聚焦地址栏等常用快捷键，能明显减少鼠标移动次数。把最常用的三四个组合键练熟，操作会顺手很多。</p>
+            <div class="topic-foot">
+              <span class="meta">2026-10-24</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">142</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="habit" data-keywords="收藏 文件夹 分类 书签栏 整理">
+          <div class="topic-thumb"><span>使用习惯</span></div>
+          <div class="topic-body">
+            <div class="topic-tag">使用习惯</div>
+            <h3>书签文件夹的分层思路</h3>
+            <p>先按用途分成“日常”“工作”“待读”三层，再在每层内按主题细分。层级控制在两层以内，查找时不必反复展开，效率更高。</p>
+            <div class="topic-foot">
+              <span class="meta">2026-10-16</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">77</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="safety" data-keywords="缓存 清理 扩展 插件 异常">
+          <div class="topic-thumb"><span>安全提示</span></div>
+          <div class="topic-body">
+            <div class="topic-tag">安全提示</div>
+            <h3>页面显示异常先排查扩展</h3>
+            <p>部分扩展会修改页面样式导致错位。遇到异常可先开无痕窗口对比，若显示正常，说明大概率是扩展影响，再逐个停用定位原因。</p>
+            <div class="topic-foot">
+              <span class="meta">2026-10-09</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">58</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="habit" data-keywords="同步 多设备 书签 设置 账号">
+          <div class="topic-thumb"><span>使用习惯</span></div>
+          <div class="topic-body">
+            <div class="topic-tag">使用习惯</div>
+            <h3>多台电脑之间的设置同步</h3>
+            <p>登录浏览器账号后可同步书签与部分设置，在家与办公电脑之间保持一致。同步前建议整理一次书签，避免把重复条目带到每台设备。</p>
+            <div class="topic-foot">
+              <span class="meta">2026-10-02</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">104</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度解析 -->
+  <section class="section alt" id="insight" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Deep Insight</span>
+        <h2 id="insight-title">深度解析：电脑端网页体验的细节</h2>
+        <p>从布局、性能到使用节奏，电脑端网页的体验由许多细节叠加而成。以下解析帮助你在日常使用中更有判断力。</p>
+      </div>
+      <div class="insight-list">
+        <article class="insight-item">
+          <div class="insight-date"><div class="d">12-01</div><div class="m">2026</div></div>
+          <div>
+            <h3>大屏布局为什么更适合信息整理</h3>
+            <p>电脑屏幕横向空间充足，栏目、摘要与辅助信息可同时呈现。对于需要对比与摘录的场景，宽屏布局减少了记忆负担，让阅读者能在一个视野内完成判断与记录。合理利用这种布局，是91网页电脑版在桌面端更舒适的重要原因。</p>
+            <div class="insight-foot"><span>电脑端体验</span><span>阅读时长约 3 分钟</span></div>
+          </div>
+        </article>
+        <article class="insight-item">
+          <div class="insight-date"><div class="d">11-25</div><div class="m">2026</div></div>
+          <div>
+            <h3>页面加载与浏览器缓存的配合</h3>
+            <p>浏览器会缓存部分资源以加快再次打开的速度。当页面内容更新后显示仍为旧版，可尝试强制刷新清理当前页缓存。理解缓存机制有助于减少“页面没变”的误判，也让日常访问更稳定。</p>
+            <div class="insight-foot"><span>性能优化</span><span>阅读时长约 4 分钟</span></div>
+          </div>
+        </article>
+        <article class="insight-item">
+          <div class="insight-date"><div class="d">11-18</div><div class="m">2026</div></div>
+          <div>
+            <h3>长时间使用的用眼节奏</h3>
+            <p>桌面使用容易连续专注过久。可以借助定时提醒，每四十分钟远眺片刻，同时把页面缩放调到无需凑近观看的比例。舒适的阅读距离与合适的对比度，比一味调大字号更能减轻疲劳。</p>
+            <div class="insight-foot"><span>使用习惯</span><span>阅读时长约 3 分钟</span></div>
+          </div>
+        </article>
+        <article class="insight-item">
+          <div class="insight-date"><div class="d">11-10</div><div class="m">2026</div></div>
+          <div>
+            <h3>网页端相比独立程序的轻量优势</h3>
+            <p>网页端无需额外安装体积较大的程序，打开浏览器即可访问，更新也由页面直接完成。对于只是偶尔查看或需要跨设备使用的用户，这种方式更轻便，也更容易与浏览器既有功能配合。</p>
+            <div class="insight-foot"><span>产品形态</span><span>阅读时长约 3 分钟</span></div>
+          </div>
+        </article>
+        <article class="insight-item">
+          <div class="insight-date"><div class="d">11-03</div><div class="m">2026</div></div>
+          <div>
+            <h3>让页内锚点成为你的阅读导航</h3>
+            <p>长页面通常提供页内锚点，点击导航即可定位到对应章节。电脑端配合鼠标滚轮与键盘翻页，在章节之间切换更快。养成先看目录再读内容的习惯，能显著减少无效滚动。</p>
+            <div class="insight-foot"><span>浏览技巧</span><span>阅读时长约 2 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section class="section" id="voices" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">User Voices</span>
+        <h2 id="voices-title">用户怎么说：电脑端使用感受</h2>
+        <p>来自不同使用场景的反馈，主要围绕桌面浏览的舒适度、操作效率与整理习惯。</p>
+      </div>
+      <div class="trust-wrap">
+        <article class="trust-card">
+          <span class="q" aria-hidden="true">“</span>
+          <p>公司电脑上处理资料时习惯用网页版，屏幕大、文字清晰，多个标签来回切换很顺畅。把常用入口收进书签后，每天开工前少了很多重复输入。</p>
+          <div class="who">
+            <span class="avatar">林</span>
+            <div><div class="name">林先生</div><div class="loc">杭州 · 产品运营</div></div>
+          </div>
+        </article>
+        <article class="trust-card">
+          <span class="q" aria-hidden="true">“</span>
+          <p>在家用大屏显示器看内容，缩放调到 110% 正好。页面的导航和锚点都挺直观，想找哪一部分直接点过去，比在手机上翻半天省事。</p>
+          <div class="who">
+            <span class="avatar">周</span>
+            <div><div class="name">周女士</div><div class="loc">成都 · 自由撰稿</div></div>
+          </div>
+        </article>
+        <article class="trust-card">
+          <span class="q" aria-hidden="true">“</span>
+          <p>比较看重电脑端的安全提示，地址栏的信息一眼能看到。遇到页面样式异常时，按指南里说的开无痕窗口对比，很快就定位到是扩展的问题。</p>
+          <div class="who">
+            <span class="avatar">陈</span>
+            <div><div class="name">陈先生</div><div class="loc">武汉 · IT 支持</div></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p style="margin-left:auto;margin-right:auto;">关于91网页电脑版与电脑端网页使用的常见疑问，点击展开查看解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91网页电脑版和手机端有什么区别？</button>
+          <div class="faq-a"><p>主要差异在屏幕空间与操作方式。电脑端可视区域更大，适合同时浏览栏目与摘要，也便于使用键鼠进行多标签切换和链接整理；手机端则更强调单手操作与随时查看。两者定位不同，可按场景选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在电脑上打开网页版需要安装额外软件吗？</button>
+          <div class="faq-a"><p>通常不需要。网页版通过浏览器访问，保持浏览器为较新版本即可。若页面使用较新的前端特性，过旧的浏览器可能出现显示或交互不完整的情况，建议更新后再试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面排版错乱或按钮点不动怎么办？</button>
+          <div class="faq-a"><p>可以依次尝试：刷新页面、调整页面缩放、用无痕窗口打开对比、暂时停用可能修改样式的扩展。若在无痕窗口中显示正常，说明多是浏览器扩展或本地缓存导致，清理后再访问即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何把常用入口保存得更整齐？</button>
+          <div class="faq-a"><p>建议在书签栏新建不超过两层的文件夹，按用途与主题命名。把稳定长期使用的入口放在固定文件夹，临时查看的链接用完即关。定期清理失效书签，可以避免列表越积越乱。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">电脑端访问时如何判断链接是否可信？</button>
+          <div class="faq-a"><p>先看地址栏的域名拼写是否与预期一致，再留意浏览器给出的连接提示。不要轻信来源不明的短链接或弹窗跳转，遇到要求输入敏感信息的页面尤其要谨慎。养成先核对再操作的习惯更重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在多台电脑之间使用有什么建议？</button>
+          <div class="faq-a"><p>可以登录浏览器账号开启书签与设置同步，让常电脑与家用电脑保持一致。同步前先整理一次书签，删掉重复与失效条目，避免把冗余内容带到每台设备。公共电脑上使用后记得退出账号。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section class="section" id="subscribe" aria-labelledby="subscribe-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="subscribe-title">订阅91网页电脑版使用更新</h2>
+          <p>获取桌面端访问技巧、排障方法与使用习惯整理。我们只发送与电脑版网页体验相关的内容，频率克制，可随时取消。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" type="button" id="subscribeBtn">立即订阅更新</button>
+          <button class="btn btn-accent" type="button" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#top" class="logo"><span class="logo-mark">91</span><span>91网页电脑版<small>电脑端访问与使用指南</small></span></a>
+        <p>围绕91网页电脑版整理桌面端访问方式、操作要点与使用习惯，帮助用户在电脑浏览器中获得更清晰、更高效的浏览体验。</p>
+        <p>内容持续更新，欢迎收藏本页以便下次查阅。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#features">电脑端特色</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#topics">精选内容</a></li>
+          <li><a href="#insight">深度解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门话题</h3>
+        <ul>
+          <li><a href="#topics">电脑端入口书签化</a></li>
+          <li><a href="#topics">页面缩放与显示调整</a></li>
+          <li><a href="#topics">多标签整理方法</a></li>
+          <li><a href="#faq">访问安全提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">用户评价</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91网页电脑版 · 电脑端使用指南</span>
+      <span>页面内容为使用经验整理，访问时请以实际页面显示为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 960){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtns = document.querySelectorAll('.like-btn');
+  likeBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var cntEl = btn.querySelector('.cnt');
+      var n = parseInt(cntEl.textContent, 10) || 0;
+      cntEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      showToast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('topicSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.topic-card'));
+  var grid = document.getElementById('topicGrid');
+  var emptyMsg = document.createElement('div');
+  emptyMsg.className = 'empty-msg';
+  emptyMsg.textContent = '没有找到匹配的话题，换个关键词试试。';
+  emptyMsg.style.display = 'none';
+  grid.appendChild(emptyMsg);
+
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords') || '')).toLowerCase();
+      var searchOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ applyFilter(); }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.textContent = '已复制链接 ✓';
+      showToast('链接已复制到剪贴板');
+      setTimeout(function(){ copyBtn.textContent = '复制本页链接'; }, 2200);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 订阅 */
+  var subBtn = document.getElementById('subscribeBtn');
+  var subscribed = false;
+  subBtn.addEventListener('click', function(){
+    subscribed = !subscribed;
+    if(subscribed){
+      subBtn.textContent = '已订阅 ✓';
+      showToast('订阅成功，更新内容将按主题推送');
+    }else{
+      subBtn.textContent = '立即订阅更新';
+      showToast('已取消订阅');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮（滚动监听） */
+  var sections = ['features','guide','topics','insight','voices','faq'];
+  var sectionEls = sections.map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var navAnchors = document.querySelectorAll('#navLinks a');
+  function highlightNav(){
+    var pos = window.pageYOffset + 120;
+    var currentId = '';
+    sectionEls.forEach(function(sec){
+      if(sec.offsetTop <= pos){ currentId = sec.id; }
+    });
+    navAnchors.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', href === currentId);
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+
+})();
+</script>
+</body>
+  </html>
